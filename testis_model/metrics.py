@@ -3,7 +3,11 @@ import pandas as pd
 import testis_model as tm
 
 def freq(clone_obs):
-    return clone_obs[0] / (clone_obs[0] + clone_obs[1])
+    """Return the focal-clone frequency, or ``NaN`` for an empty sample."""
+    total = clone_obs[0] + clone_obs[1]
+    if total == 0:
+        return np.nan
+    return clone_obs[0] / total
 
 def init_time(data):
     time = data.loc[data['obs_result'].apply(lambda x: x[0] != 0), 'time'].min()

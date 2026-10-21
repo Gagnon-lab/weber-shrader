@@ -1,5 +1,5 @@
 import pandas as pd
-from saving_loading import find_scenarios, load_all_scenarios
+from saving_loading import find_scenarios, load_all_scenarios, load_clone_names
 from joblib import Parallel, delayed
 from tqdm import tqdm
 import argparse
@@ -13,6 +13,19 @@ import testis_model as tm
 from testis_model.metrics import init_time, freq_at, run_likelihood, size
 
 lm = tm.likelihood.LikelihoodModel(1000)
+
+
+def run_likelihood_or_na(data):
+    """Run the likelihood only when a drift rate is identifiable."""
+    observed = data.loc[data['obs_result'].apply(lambda result: result[0] > 0)]
+
+    # A clone absent throughout this window has no initial frequency, and one
+    # observed time point contains no information about a drift rate.
+    if observed['time'].nunique() < 2:
+        return (pd.NA,) * 5
+
+    return run_likelihood(data, lm=lm)
+
 
 def process_clone(data):
     series = dict()
@@ -29,16 +42,13 @@ def process_clone(data):
             category=RuntimeWarning,
             message=".*invalid value encountered in subtract.*"
         )
-        r_opt, l_max, lower, upper, l_null = \
-            run_likelihood(data, lm = lm)
+        r_opt, l_max, lower, upper, l_null = run_likelihood_or_na(data)
 
         data_early = data.query('time <= 12').copy()
-        r_opt_e, l_max_e, lower_e, upper_e, l_null_e = \
-            run_likelihood(data_early, lm = lm)
+        r_opt_e, _, _, _, _ = run_likelihood_or_na(data_early)
 
         data_late = data.query('time > 12').copy()
-        r_opt_l, l_max_l, lower_l, upper_l, l_null_l = \
-            run_likelihood(data, lm = lm)
+        r_opt_l, _, _, _, _ = run_likelihood_or_na(data_late)
 
     series['r_opt'] = r_opt
     series['l_max'] = l_max
@@ -67,6 +77,8 @@ def process_scenario(scenario, n_sims, overwrite):
         return {'scenario': scenario, 'status': 'skipped - file already exists'}
 
     fish_data, clone_data = load_all_scenarios(scenario)
+    barcode_path = os.path.join(directory, 'barcodes.json')
+    barcode_names = load_clone_names(scenario) if os.path.exists(barcode_path) else {}
 
     if n_sims is None:
         items = clone_data.items()
@@ -83,6 +95,7 @@ def process_scenario(scenario, n_sims, overwrite):
             series['fish'] = fish
             series['duplicate'] = duplicate
             series['clone'] = clone
+            series['barcode'] = barcode_names.get((fish, clone), clone)
             
             all_series.append(series)
         except Exception as e:

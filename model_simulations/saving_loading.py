@@ -130,3 +130,5 @@ def load_clone_names(name, directory = 'scenarios'):
             for i, clone in enumerate(bc_list):
                 barcodes[int(fish), i] = clone
                 barcodes[int(fish), clone] = i
+
+    return barcodes
