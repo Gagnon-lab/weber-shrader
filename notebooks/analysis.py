@@ -102,25 +102,23 @@ master_colors = [
 
 color_map = dict(zip(master_fish_order, master_colors))
 
-# Load in the clone results file.
+def load_clone_results():
+    """Load and prepare the clone-results table used by figure notebooks."""
+    file_path = os.path.join('..', 'model_simulations', 'all_clone_results.csv')
+    df = pd.read_csv(file_path)
 
-file_path = os.path.join('..', 'model_simulations', 'all_clone_results.csv')
-df = pd.read_csv(file_path)
+    # Only include data that has at least 2 observations and are not trivial.
+    df = df.query('n_transient > 1').copy()
 
-exp_scenario = 'full_pipeline'
+    df['l_gap'] = df['l_max'] - df['l_null']
 
-# Only include data that has at least 2 observations and are not trivial.
-invalid_real_entries = df.query('scenario == @exp_scenario').query('n_transient < 2')
-df = df.query('n_transient > 1').copy()
+    # Test statistic 3.84 corresponds to
+    # an alpha=0.05 signifiance level.
+    df['pass_null'] = 2 * df['l_gap'] > 3.84
 
-df['l_gap'] = df['l_max'] - df['l_null']
+    with np.errstate(divide='ignore', invalid='ignore'):
+        df['log_r'] = np.log(df['r_opt'])
+        df['log10_r'] = np.log10(df['r_opt'])
 
-# Test statistic 3.84 corresponds to
-# an alpha=0.05 signifiance level.
-df['pass_null'] = 2 * df['l_gap'] > 3.84
-
-with np.errstate(divide='ignore', invalid='ignore'):
-    df['log_r'] = np.log(df['r_opt'])
-    df['log10_r'] = np.log10(df['r_opt'])
-    
-df['symlog10_r'] = symlog10(df['r_opt'])
+    df['symlog10_r'] = symlog10(df['r_opt'])
+    return df
