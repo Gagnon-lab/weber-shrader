@@ -30,10 +30,10 @@ def _arrange_counts(counts, continuity, rng, clone_choice="uniform", first_clone
         remaining[current] -= 1
         if i == len(arrangement) - 1:
             break
-        others = np.flatnonzero((remaining > 0) & (np.arange(len(remaining)) != current))
-        if remaining[current] > 0 and (not len(others) or rng.random() < continuity):
+        available = np.flatnonzero(remaining > 0)
+        if remaining[current] > 0 and rng.random() < continuity:
             continue
-        current = _choose_clone(remaining, others, clone_choice, rng)
+        current = _choose_clone(remaining, available, clone_choice, rng)
     return arrangement
 
 
@@ -111,6 +111,7 @@ class SpatialAdvancedTestisModel:
         positions = initialize_spatial_state(
             counts, self.tubule_lengths, self.c1, self.c2, rng, self.clone_choice
         )
+        initial_positions = positions.copy()
         sperm = np.zeros(self.n_clones, dtype=np.int64)
         times = np.sort(np.concatenate((record_times, sample_times)))
         sample_flags = np.isin(times, sample_times)
@@ -140,6 +141,7 @@ class SpatialAdvancedTestisModel:
         })
         spatial_result = {
             "tubule_lengths": self.tubule_lengths.copy(),
+            "initial_state": self._split_snapshots(initial_positions[np.newaxis, :])[0],
             "sample_times": sample_times_out.copy(),
             "sample_states": self._split_snapshots(sample_positions),
             "record_times": record_times_out.copy(),

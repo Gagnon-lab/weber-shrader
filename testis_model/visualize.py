@@ -103,3 +103,29 @@ def plot_tubules(spatial_result, time, ax=None, colors=None):
                   labels=np.arange(1, len(tubules) + 1))
     ax.set_aspect("auto")
     return ax
+
+
+def plot_initial_tubules(spatial_result, ax=None, colors=None):
+    """Plot clone identities in every tubule before the simulation begins."""
+    if colors is None:
+        colors = default_colors
+
+    tubules = spatial_result["initial_state"]
+    if ax is None:
+        _, ax = plt.subplots(figsize=(12, max(2.5, 0.6 * len(tubules))))
+
+    max_clone = max(int(np.max(tubule)) for tubule in tubules if len(tubule))
+    clone_colors = np.tile(colors, -(-(max_clone + 1) // len(colors)))
+    row_spacing = 1.25
+    for i, tubule in enumerate(tubules):
+        y = i * row_spacing
+        for x, clone in enumerate(tubule):
+            ax.add_patch(Rectangle((x, y), 1, 1, facecolor=clone_colors[clone]))
+
+    max_length = max(map(len, tubules))
+    ax.set(xlim=(0, max_length), ylim=(len(tubules) * row_spacing, 0),
+           xlabel="Position", ylabel="Tubule", title="Initial state")
+    ax.set_yticks(np.arange(len(tubules)) * row_spacing + 0.5,
+                  labels=np.arange(1, len(tubules) + 1))
+    ax.set_aspect("auto")
+    return ax
