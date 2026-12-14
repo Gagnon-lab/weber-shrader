@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-06-01T18:46:50.523884</dc:date>
+    <dc:date>2026-12-14T10:43:05.256390</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -110,214 +110,7 @@ z
    <g id="matplotlib.axis_1"/>
    <g id="matplotlib.axis_2"/>
    <g id="text_1">
-    <!-- Fish 1 (100%) -->
-    <g transform="translate(19.632813 8.096021) scale(0.07 -0.07)">
-     <defs>
-      <path id="Arial-BoldMT-46" d="M 472 0 
-L 472 4581 
-L 3613 4581 
-L 3613 3806 
-L 1397 3806 
-L 1397 2722 
-L 3309 2722 
-L 3309 1947 
-L 1397 1947 
-L 1397 0 
-L 472 0 
-z
-" transform="scale(0.015625)"/>
-      <path id="Arial-BoldMT-69" d="M 459 3769 
-L 459 4581 
-L 1338 4581 
-L 1338 3769 
-L 459 3769 
-z
-M 459 0 
-L 459 3319 
-L 1338 3319 
-L 1338 0 
-L 459 0 
-z
-" transform="scale(0.015625)"/>
-      <path id="Arial-BoldMT-73" d="M 150 947 
-L 1031 1081 
-Q 1088 825 1259 692 
-Q 1431 559 1741 559 
-Q 2081 559 2253 684 
-Q 2369 772 2369 919 
-Q 2369 1019 2306 1084 
-Q 2241 1147 2013 1200 
-Q 950 1434 666 1628 
-Q 272 1897 272 2375 
-Q 272 2806 612 3100 
-Q 953 3394 1669 3394 
-Q 2350 3394 2681 3172 
-Q 3013 2950 3138 2516 
-L 2309 2363 
-Q 2256 2556 2107 2659 
-Q 1959 2763 1684 2763 
-Q 1338 2763 1188 2666 
-Q 1088 2597 1088 2488 
-Q 1088 2394 1175 2328 
-Q 1294 2241 1995 2081 
-Q 2697 1922 2975 1691 
-Q 3250 1456 3250 1038 
-Q 3250 581 2869 253 
-Q 2488 -75 1741 -75 
-Q 1063 -75 667 200 
-Q 272 475 150 947 
-z
-" transform="scale(0.015625)"/>
-      <path id="Arial-BoldMT-68" d="M 1334 4581 
-L 1334 2897 
-Q 1759 3394 2350 3394 
-Q 2653 3394 2897 3281 
-Q 3141 3169 3264 2994 
-Q 3388 2819 3433 2606 
-Q 3478 2394 3478 1947 
-L 3478 0 
-L 2600 0 
-L 2600 1753 
-Q 2600 2275 2550 2415 
-Q 2500 2556 2373 2639 
-Q 2247 2722 2056 2722 
-Q 1838 2722 1666 2615 
-Q 1494 2509 1414 2295 
-Q 1334 2081 1334 1663 
-L 1334 0 
-L 456 0 
-L 456 4581 
-L 1334 4581 
-z
-" transform="scale(0.015625)"/>
-      <path id="Arial-BoldMT-20" transform="scale(0.015625)"/>
-      <path id="Arial-BoldMT-31" d="M 2519 0 
-L 1641 0 
-L 1641 3309 
-Q 1159 2859 506 2644 
-L 506 3441 
-Q 850 3553 1253 3867 
-Q 1656 4181 1806 4600 
-L 2519 4600 
-L 2519 0 
-z
-" transform="scale(0.015625)"/>
-      <path id="Arial-BoldMT-28" d="M 1916 -1347 
-L 1313 -1347 
-Q 834 -625 584 153 
-Q 334 931 334 1659 
-Q 334 2563 644 3369 
-Q 913 4069 1325 4659 
-L 1925 4659 
-Q 1497 3713 1336 3048 
-Q 1175 2384 1175 1641 
-Q 1175 1128 1270 590 
-Q 1366 53 1531 -431 
-Q 1641 -750 1916 -1347 
-z
-" transform="scale(0.015625)"/>
-      <path id="Arial-BoldMT-30" d="M 1756 4600 
-Q 2422 4600 2797 4125 
-Q 3244 3563 3244 2259 
-Q 3244 959 2794 391 
-Q 2422 -78 1756 -78 
-Q 1088 -78 678 436 
-Q 269 950 269 2269 
-Q 269 3563 719 4131 
-Q 1091 4600 1756 4600 
-z
-M 1756 3872 
-Q 1597 3872 1472 3770 
-Q 1347 3669 1278 3406 
-Q 1188 3066 1188 2259 
-Q 1188 1453 1269 1151 
-Q 1350 850 1473 750 
-Q 1597 650 1756 650 
-Q 1916 650 2041 751 
-Q 2166 853 2234 1116 
-Q 2325 1453 2325 2259 
-Q 2325 3066 2244 3367 
-Q 2163 3669 2039 3770 
-Q 1916 3872 1756 3872 
-z
-" transform="scale(0.015625)"/>
-      <path id="Arial-BoldMT-25" d="M 278 3450 
-Q 278 4066 548 4362 
-Q 819 4659 1281 4659 
-Q 1759 4659 2029 4364 
-Q 2300 4069 2300 3450 
-Q 2300 2834 2029 2537 
-Q 1759 2241 1297 2241 
-Q 819 2241 548 2536 
-Q 278 2831 278 3450 
-z
-M 963 3456 
-Q 963 3009 1066 2856 
-Q 1144 2744 1281 2744 
-Q 1422 2744 1500 2856 
-Q 1600 3009 1600 3456 
-Q 1600 3903 1500 4053 
-Q 1422 4169 1281 4169 
-Q 1144 4169 1066 4056 
-Q 963 3903 963 3456 
-z
-M 1950 -175 
-L 1300 -175 
-L 3741 4659 
-L 4372 4659 
-L 1950 -175 
-z
-M 3369 1028 
-Q 3369 1644 3639 1941 
-Q 3909 2238 4378 2238 
-Q 4850 2238 5120 1941 
-Q 5391 1644 5391 1028 
-Q 5391 409 5120 112 
-Q 4850 -184 4388 -184 
-Q 3909 -184 3639 112 
-Q 3369 409 3369 1028 
-z
-M 4053 1031 
-Q 4053 584 4156 434 
-Q 4234 319 4372 319 
-Q 4513 319 4588 431 
-Q 4691 584 4691 1031 
-Q 4691 1478 4591 1631 
-Q 4513 1744 4372 1744 
-Q 4231 1744 4156 1631 
-Q 4053 1478 4053 1031 
-z
-" transform="scale(0.015625)"/>
-      <path id="Arial-BoldMT-29" d="M 216 -1347 
-Q 475 -791 581 -494 
-Q 688 -197 778 190 
-Q 869 578 912 926 
-Q 956 1275 956 1641 
-Q 956 2384 797 3048 
-Q 638 3713 209 4659 
-L 806 4659 
-Q 1278 3988 1539 3234 
-Q 1800 2481 1800 1706 
-Q 1800 1053 1594 306 
-Q 1359 -531 822 -1347 
-L 216 -1347 
-z
-" transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#Arial-BoldMT-46"/>
-     <use xlink:href="#Arial-BoldMT-69" transform="translate(61.083984 0)"/>
-     <use xlink:href="#Arial-BoldMT-73" transform="translate(88.867188 0)"/>
-     <use xlink:href="#Arial-BoldMT-68" transform="translate(144.482422 0)"/>
-     <use xlink:href="#Arial-BoldMT-20" transform="translate(205.566406 0)"/>
-     <use xlink:href="#Arial-BoldMT-31" transform="translate(233.349609 0)"/>
-     <use xlink:href="#Arial-BoldMT-20" transform="translate(288.964844 0)"/>
-     <use xlink:href="#Arial-BoldMT-28" transform="translate(316.748047 0)"/>
-     <use xlink:href="#Arial-BoldMT-31" transform="translate(350.048828 0)"/>
-     <use xlink:href="#Arial-BoldMT-30" transform="translate(405.664062 0)"/>
-     <use xlink:href="#Arial-BoldMT-30" transform="translate(461.279297 0)"/>
-     <use xlink:href="#Arial-BoldMT-25" transform="translate(516.894531 0)"/>
-     <use xlink:href="#Arial-BoldMT-29" transform="translate(605.810547 0)"/>
-    </g>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle" x="42" y="8.096021" transform="rotate(-0 42 8.096021)">Fish 1 (100%)</text>
    </g>
   </g>
   <g id="axes_2">
@@ -336,165 +129,81 @@ z
 " style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_11">
-    <path d="M 95.257001 44.52366 
-C 94.69225 49.140186 95.174546 53.825175 96.667981 58.229821 
-C 98.161417 62.634468 100.627987 66.646677 103.884047 69.967723 
+    <path d="M 98.981018 63.425559 
+C 99.649325 64.618146 100.39586 65.765178 101.215722 66.859128 
+C 102.035583 67.953078 102.926975 68.99155 103.884047 69.967723 
 L 126 48.284531 
 z
-" style="fill: #d7c9f2; fill-opacity: 0.54902; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+" style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_12">
-    <path d="M 99.693943 31.936212 
-C 98.509365 33.842316 97.535459 35.871535 96.789393 37.988099 
-C 96.043327 40.104664 95.529509 42.296061 95.257001 44.52366 
+    <path d="M 96.33352 57.182627 
+C 96.658948 58.267612 97.043651 59.333924 97.485897 60.376764 
+C 97.928144 61.419603 98.42727 62.4374 98.981018 63.425559 
 L 126 48.284531 
 z
-" style="fill: #d7c9f2; fill-opacity: 0.54902; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+" style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_13">
-    <path d="M 104.888024 25.622656 
-C 103.887756 26.554514 102.950276 27.551579 102.081747 28.607302 
-C 101.213217 29.663025 100.41554 30.775094 99.693943 31.936212 
+    <path d="M 95.643374 54.428742 
+C 95.737279 54.892695 95.841804 55.354431 95.956875 55.813593 
+C 96.071945 56.272754 96.197527 56.729222 96.33352 57.182627 
 L 126 48.284531 
 z
 " style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_14">
-    <path d="M 111.476667 20.928565 
-C 110.281953 21.562839 109.130071 22.274701 108.028425 23.059572 
-C 106.926779 23.844443 105.877733 24.700635 104.888024 25.622656 
+    <path d="M 95.391335 53.015888 
+C 95.427879 53.252297 95.467158 53.488272 95.509169 53.723772 
+C 95.551181 53.959271 95.595919 54.194279 95.643374 54.428742 
 L 126 48.284531 
 z
-" style="fill: #d7c9f2; fill-opacity: 0.54902; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+" style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_15">
-    <path d="M 117.778123 18.423572 
-C 116.686026 18.724268 115.611247 19.084652 114.558632 19.503093 
-C 113.506017 19.921534 112.477149 20.397407 111.476667 20.928565 
+    <path d="M 95.344718 52.703789 
+C 95.352222 52.755844 95.35986 52.807881 95.36763 52.859897 
+C 95.3754 52.911914 95.383301 52.963911 95.391335 53.015888 
 L 126 48.284531 
 z
 " style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_16">
-    <path d="M 121.425888 17.651973 
-C 120.810871 17.743808 120.198751 17.854147 119.590377 17.982834 
-C 118.982003 18.111521 118.377649 18.258499 117.778123 18.423572 
+    <path d="M 103.424165 27.080576 
+C 100.240069 30.47068 97.860102 34.534856 96.461462 38.970515 
+C 95.062821 43.406174 94.6811 48.100434 95.344718 52.703789 
 L 126 48.284531 
 z
 " style="fill: #d7c9f2; fill-opacity: 0.54902; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_17">
-    <path d="M 124.250075 17.361823 
-C 123.777469 17.388568 123.305539 17.426145 122.834655 17.474521 
-C 122.363772 17.522898 121.894059 17.582065 121.425888 17.651973 
+    <path d="M 114.44284 19.549393 
+C 112.36073 20.386809 110.375799 21.448046 108.523021 22.714406 
+C 106.670243 23.980765 104.960575 25.444761 103.424165 27.080576 
 L 126 48.284531 
 z
-" style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+" style="fill: #d7c9f2; fill-opacity: 0.54902; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_18">
-    <path d="M 125.684443 17.313956 
-C 125.445237 17.316393 125.20606 17.321601 124.966975 17.32958 
-C 124.727889 17.337558 124.488912 17.348308 124.250075 17.361823 
+    <path d="M 122.278268 17.53677 
+C 120.935427 17.699308 119.604666 17.949641 118.294553 18.28616 
+C 116.98444 18.62268 115.697784 19.04466 114.44284 19.549393 
 L 126 48.284531 
 z
-" style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+" style="fill: #d7c9f2; fill-opacity: 0.54902; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_19">
-    <path d="M 125.999986 17.312348 
-C 125.947394 17.312348 125.894803 17.312483 125.842212 17.312751 
-C 125.789622 17.313018 125.737032 17.313421 125.684443 17.313956 
+    <path d="M 126 17.312348 
+C 125.378162 17.312348 124.756465 17.331075 124.135754 17.368504 
+C 123.515043 17.405934 122.895601 17.462047 122.278268 17.53677 
 L 126 48.284531 
 z
-" style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+" style="fill: #d7c9f2; fill-opacity: 0.54902; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="matplotlib.axis_3"/>
    <g id="matplotlib.axis_4"/>
    <g id="text_2">
-    <!-- Fish 5 (73%) -->
-    <g transform="translate(105.579141 8.096021) scale(0.07 -0.07)">
-     <defs>
-      <path id="Arial-BoldMT-35" d="M 284 1178 
-L 1159 1269 
-Q 1197 972 1381 798 
-Q 1566 625 1806 625 
-Q 2081 625 2272 848 
-Q 2463 1072 2463 1522 
-Q 2463 1944 2273 2155 
-Q 2084 2366 1781 2366 
-Q 1403 2366 1103 2031 
-L 391 2134 
-L 841 4519 
-L 3163 4519 
-L 3163 3697 
-L 1506 3697 
-L 1369 2919 
-Q 1663 3066 1969 3066 
-Q 2553 3066 2959 2641 
-Q 3366 2216 3366 1538 
-Q 3366 972 3038 528 
-Q 2591 -78 1797 -78 
-Q 1163 -78 763 262 
-Q 363 603 284 1178 
-z
-" transform="scale(0.015625)"/>
-      <path id="Arial-BoldMT-37" d="M 272 3703 
-L 272 4519 
-L 3275 4519 
-L 3275 3881 
-Q 2903 3516 2518 2831 
-Q 2134 2147 1932 1376 
-Q 1731 606 1734 0 
-L 888 0 
-Q 909 950 1279 1937 
-Q 1650 2925 2269 3703 
-L 272 3703 
-z
-" transform="scale(0.015625)"/>
-      <path id="Arial-BoldMT-33" d="M 241 1216 
-L 1091 1319 
-Q 1131 994 1309 822 
-Q 1488 650 1741 650 
-Q 2013 650 2198 856 
-Q 2384 1063 2384 1413 
-Q 2384 1744 2206 1937 
-Q 2028 2131 1772 2131 
-Q 1603 2131 1369 2066 
-L 1466 2781 
-Q 1822 2772 2009 2936 
-Q 2197 3100 2197 3372 
-Q 2197 3603 2059 3740 
-Q 1922 3878 1694 3878 
-Q 1469 3878 1309 3722 
-Q 1150 3566 1116 3266 
-L 306 3403 
-Q 391 3819 561 4067 
-Q 731 4316 1036 4458 
-Q 1341 4600 1719 4600 
-Q 2366 4600 2756 4188 
-Q 3078 3850 3078 3425 
-Q 3078 2822 2419 2463 
-Q 2813 2378 3048 2084 
-Q 3284 1791 3284 1375 
-Q 3284 772 2843 347 
-Q 2403 -78 1747 -78 
-Q 1125 -78 715 280 
-Q 306 638 241 1216 
-z
-" transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#Arial-BoldMT-46"/>
-     <use xlink:href="#Arial-BoldMT-69" transform="translate(61.083984 0)"/>
-     <use xlink:href="#Arial-BoldMT-73" transform="translate(88.867188 0)"/>
-     <use xlink:href="#Arial-BoldMT-68" transform="translate(144.482422 0)"/>
-     <use xlink:href="#Arial-BoldMT-20" transform="translate(205.566406 0)"/>
-     <use xlink:href="#Arial-BoldMT-35" transform="translate(233.349609 0)"/>
-     <use xlink:href="#Arial-BoldMT-20" transform="translate(288.964844 0)"/>
-     <use xlink:href="#Arial-BoldMT-28" transform="translate(316.748047 0)"/>
-     <use xlink:href="#Arial-BoldMT-37" transform="translate(350.048828 0)"/>
-     <use xlink:href="#Arial-BoldMT-33" transform="translate(405.664062 0)"/>
-     <use xlink:href="#Arial-BoldMT-25" transform="translate(461.279297 0)"/>
-     <use xlink:href="#Arial-BoldMT-29" transform="translate(550.195312 0)"/>
-    </g>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle" x="126" y="8.096021" transform="rotate(-0 126 8.096021)">Fish 5 (73%)</text>
    </g>
   </g>
   <g id="axes_3">
@@ -603,44 +312,7 @@ z
    <g id="matplotlib.axis_5"/>
    <g id="matplotlib.axis_6"/>
    <g id="text_3">
-    <!-- Fish 14 (100%) -->
-    <g transform="translate(185.686484 8.096021) scale(0.07 -0.07)">
-     <defs>
-      <path id="Arial-BoldMT-34" d="M 1994 0 
-L 1994 922 
-L 119 922 
-L 119 1691 
-L 2106 4600 
-L 2844 4600 
-L 2844 1694 
-L 3413 1694 
-L 3413 922 
-L 2844 922 
-L 2844 0 
-L 1994 0 
-z
-M 1994 1694 
-L 1994 3259 
-L 941 1694 
-L 1994 1694 
-z
-" transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#Arial-BoldMT-46"/>
-     <use xlink:href="#Arial-BoldMT-69" transform="translate(61.083984 0)"/>
-     <use xlink:href="#Arial-BoldMT-73" transform="translate(88.867188 0)"/>
-     <use xlink:href="#Arial-BoldMT-68" transform="translate(144.482422 0)"/>
-     <use xlink:href="#Arial-BoldMT-20" transform="translate(205.566406 0)"/>
-     <use xlink:href="#Arial-BoldMT-31" transform="translate(233.349609 0)"/>
-     <use xlink:href="#Arial-BoldMT-34" transform="translate(288.964844 0)"/>
-     <use xlink:href="#Arial-BoldMT-20" transform="translate(344.580078 0)"/>
-     <use xlink:href="#Arial-BoldMT-28" transform="translate(372.363281 0)"/>
-     <use xlink:href="#Arial-BoldMT-31" transform="translate(405.664062 0)"/>
-     <use xlink:href="#Arial-BoldMT-30" transform="translate(461.279297 0)"/>
-     <use xlink:href="#Arial-BoldMT-30" transform="translate(516.894531 0)"/>
-     <use xlink:href="#Arial-BoldMT-25" transform="translate(572.509766 0)"/>
-     <use xlink:href="#Arial-BoldMT-29" transform="translate(661.425781 0)"/>
-    </g>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle" x="210" y="8.096021" transform="rotate(-0 210 8.096021)">Fish 14 (100%)</text>
    </g>
   </g>
   <g id="axes_4">
@@ -683,164 +355,89 @@ z
 " style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_36">
-    <path d="M 24.543985 112.700089 
-C 23.440679 113.452864 22.387221 114.27622 21.390211 115.165 
-C 20.393201 116.053779 19.454729 117.00612 18.580668 118.016058 
+    <path d="M 20.663123 115.83428 
+C 20.298591 116.180733 19.94255 116.536016 19.595319 116.899807 
+C 19.248089 117.263599 18.909773 117.635792 18.580668 118.016058 
 L 42 138.284531 
 z
-" style="fill: #d7c9f2; fill-opacity: 0.54902; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+" style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_37">
-    <path d="M 27.11523 111.123535 
-C 26.674208 111.365225 26.239132 111.617622 25.8104 111.880497 
-C 25.381669 112.143372 24.959408 112.41665 24.543985 112.700089 
+    <path d="M 22.92146 113.886059 
+C 22.529702 114.192397 22.145379 114.508127 21.768825 114.832972 
+C 21.392272 115.157817 21.023599 115.491681 20.663123 115.83428 
 L 42 138.284531 
 z
 " style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_38">
-    <path d="M 29.796753 109.817764 
-C 29.339674 110.013707 28.887372 110.220631 28.440258 110.438355 
-C 27.993143 110.656079 27.551343 110.884538 27.11523 111.123535 
+    <path d="M 25.071052 112.348325 
+C 24.702053 112.589176 24.338239 112.83787 23.979851 113.094247 
+C 23.621463 113.350624 23.268582 113.614625 22.92146 113.886059 
 L 42 138.284531 
 z
 " style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_39">
-    <path d="M 32.268173 108.880999 
-C 31.849841 109.019457 31.434511 109.166827 31.022467 109.323007 
-C 30.610422 109.479188 30.201759 109.644145 29.796753 109.817764 
+    <path d="M 27.049041 111.159913 
+C 26.712138 111.345612 26.378727 111.53757 26.048975 111.73569 
+C 25.719224 111.93381 25.393194 112.138058 25.071052 112.348325 
 L 42 138.284531 
 z
 " style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_40">
-    <path d="M 34.484339 108.238051 
-C 34.111145 108.331401 33.739723 108.431693 33.370266 108.538879 
-C 33.000809 108.646064 32.633381 108.760125 32.268173 108.880999 
+    <path d="M 28.790328 110.270594 
+C 28.495525 110.409606 28.202928 110.553265 27.912659 110.701513 
+C 27.622391 110.849761 27.334485 111.002576 27.049041 111.159913 
 L 42 138.284531 
 z
 " style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_41">
-    <path d="M 36.395157 107.823707 
-C 36.074607 107.882689 35.755007 107.946726 35.436478 108.015797 
-C 35.117948 108.084869 34.800529 108.158961 34.484339 108.238051 
+    <path d="M 30.560856 109.502209 
+C 30.261866 109.621038 29.964747 109.744519 29.669605 109.872605 
+C 29.374463 110.000692 29.081336 110.133373 28.790328 110.270594 
 L 42 138.284531 
 z
 " style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_42">
-    <path d="M 38.303326 107.533747 
-C 37.983888 107.572148 37.665069 107.615524 37.346983 107.66386 
-C 37.028897 107.712196 36.711583 107.765483 36.395157 107.823707 
+    <path d="M 32.315997 108.865215 
+C 32.020356 108.962531 31.726198 109.064299 31.433625 109.170482 
+C 31.141052 109.276665 30.850096 109.387255 30.560856 109.502209 
 L 42 138.284531 
 z
 " style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_43">
-    <path d="M 40.163027 107.366872 
-C 39.852327 107.385333 39.541915 107.408476 39.231912 107.436293 
-C 38.921908 107.464109 38.61235 107.496599 38.303326 107.533747 
+    <path d="M 33.313844 108.555307 
+C 33.14668 108.604149 32.97993 108.654399 32.813613 108.706053 
+C 32.647297 108.757706 32.481419 108.810763 32.315997 108.865215 
 L 42 138.284531 
 z
 " style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_44">
-    <path d="M 41.206949 107.322504 
-C 41.032853 107.326964 40.858798 107.33289 40.684801 107.340285 
-C 40.510805 107.34768 40.336874 107.356544 40.163027 107.366872 
+    <path d="M 34.077931 108.342638 
+C 33.950136 108.376451 33.822566 108.41108 33.695214 108.446524 
+C 33.567863 108.481969 33.440731 108.518234 33.313844 108.555307 
 L 42 138.284531 
 z
 " style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_45">
     <path d="M 42 107.312348 
-C 41.86781 107.312348 41.735622 107.313194 41.603442 107.314887 
-C 41.471263 107.316579 41.339096 107.31912 41.206949 107.322504 
+C 40.664352 107.312348 39.330102 107.398747 38.005608 107.571002 
+C 36.681114 107.743256 35.369149 108.001005 34.077931 108.342638 
 L 42 138.284531 
 z
-" style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+" style="fill: #d7c9f2; fill-opacity: 0.54902; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="matplotlib.axis_7"/>
    <g id="matplotlib.axis_8"/>
    <g id="text_4">
-    <!-- Fish 35 (96%) -->
-    <g transform="translate(19.632813 98.096021) scale(0.07 -0.07)">
-     <defs>
-      <path id="Arial-BoldMT-39" d="M 291 1059 
-L 1141 1153 
-Q 1172 894 1303 769 
-Q 1434 644 1650 644 
-Q 1922 644 2112 894 
-Q 2303 1144 2356 1931 
-Q 2025 1547 1528 1547 
-Q 988 1547 595 1964 
-Q 203 2381 203 3050 
-Q 203 3747 617 4173 
-Q 1031 4600 1672 4600 
-Q 2369 4600 2816 4061 
-Q 3263 3522 3263 2288 
-Q 3263 1031 2797 475 
-Q 2331 -81 1584 -81 
-Q 1047 -81 715 205 
-Q 384 491 291 1059 
-z
-M 2278 2978 
-Q 2278 3403 2083 3637 
-Q 1888 3872 1631 3872 
-Q 1388 3872 1227 3680 
-Q 1066 3488 1066 3050 
-Q 1066 2606 1241 2398 
-Q 1416 2191 1678 2191 
-Q 1931 2191 2104 2391 
-Q 2278 2591 2278 2978 
-z
-" transform="scale(0.015625)"/>
-      <path id="Arial-BoldMT-36" d="M 3247 3459 
-L 2397 3366 
-Q 2366 3628 2234 3753 
-Q 2103 3878 1894 3878 
-Q 1616 3878 1423 3628 
-Q 1231 3378 1181 2588 
-Q 1509 2975 1997 2975 
-Q 2547 2975 2939 2556 
-Q 3331 2138 3331 1475 
-Q 3331 772 2918 347 
-Q 2506 -78 1859 -78 
-Q 1166 -78 719 461 
-Q 272 1000 272 2228 
-Q 272 3488 737 4044 
-Q 1203 4600 1947 4600 
-Q 2469 4600 2811 4308 
-Q 3153 4016 3247 3459 
-z
-M 1256 1544 
-Q 1256 1116 1453 883 
-Q 1650 650 1903 650 
-Q 2147 650 2309 840 
-Q 2472 1031 2472 1466 
-Q 2472 1913 2297 2120 
-Q 2122 2328 1859 2328 
-Q 1606 2328 1431 2129 
-Q 1256 1931 1256 1544 
-z
-" transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#Arial-BoldMT-46"/>
-     <use xlink:href="#Arial-BoldMT-69" transform="translate(61.083984 0)"/>
-     <use xlink:href="#Arial-BoldMT-73" transform="translate(88.867188 0)"/>
-     <use xlink:href="#Arial-BoldMT-68" transform="translate(144.482422 0)"/>
-     <use xlink:href="#Arial-BoldMT-20" transform="translate(205.566406 0)"/>
-     <use xlink:href="#Arial-BoldMT-33" transform="translate(233.349609 0)"/>
-     <use xlink:href="#Arial-BoldMT-35" transform="translate(288.964844 0)"/>
-     <use xlink:href="#Arial-BoldMT-20" transform="translate(344.580078 0)"/>
-     <use xlink:href="#Arial-BoldMT-28" transform="translate(372.363281 0)"/>
-     <use xlink:href="#Arial-BoldMT-39" transform="translate(405.664062 0)"/>
-     <use xlink:href="#Arial-BoldMT-36" transform="translate(461.279297 0)"/>
-     <use xlink:href="#Arial-BoldMT-25" transform="translate(516.894531 0)"/>
-     <use xlink:href="#Arial-BoldMT-29" transform="translate(605.810547 0)"/>
-    </g>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle" x="42" y="98.096021" transform="rotate(-0 42 98.096021)">Fish 35 (96%)</text>
    </g>
   </g>
   <g id="axes_5">
@@ -945,64 +542,7 @@ z
    <g id="matplotlib.axis_9"/>
    <g id="matplotlib.axis_10"/>
    <g id="text_5">
-    <!-- Fish 38 (100%) -->
-    <g transform="translate(101.686484 98.096021) scale(0.07 -0.07)">
-     <defs>
-      <path id="Arial-BoldMT-38" d="M 1025 2472 
-Q 684 2616 529 2867 
-Q 375 3119 375 3419 
-Q 375 3931 733 4265 
-Q 1091 4600 1750 4600 
-Q 2403 4600 2764 4265 
-Q 3125 3931 3125 3419 
-Q 3125 3100 2959 2851 
-Q 2794 2603 2494 2472 
-Q 2875 2319 3073 2025 
-Q 3272 1731 3272 1347 
-Q 3272 713 2867 316 
-Q 2463 -81 1791 -81 
-Q 1166 -81 750 247 
-Q 259 634 259 1309 
-Q 259 1681 443 1992 
-Q 628 2303 1025 2472 
-z
-M 1206 3356 
-Q 1206 3094 1354 2947 
-Q 1503 2800 1750 2800 
-Q 2000 2800 2150 2948 
-Q 2300 3097 2300 3359 
-Q 2300 3606 2151 3754 
-Q 2003 3903 1759 3903 
-Q 1506 3903 1356 3753 
-Q 1206 3603 1206 3356 
-z
-M 1125 1394 
-Q 1125 1031 1311 828 
-Q 1497 625 1775 625 
-Q 2047 625 2225 820 
-Q 2403 1016 2403 1384 
-Q 2403 1706 2222 1901 
-Q 2041 2097 1763 2097 
-Q 1441 2097 1283 1875 
-Q 1125 1653 1125 1394 
-z
-" transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#Arial-BoldMT-46"/>
-     <use xlink:href="#Arial-BoldMT-69" transform="translate(61.083984 0)"/>
-     <use xlink:href="#Arial-BoldMT-73" transform="translate(88.867188 0)"/>
-     <use xlink:href="#Arial-BoldMT-68" transform="translate(144.482422 0)"/>
-     <use xlink:href="#Arial-BoldMT-20" transform="translate(205.566406 0)"/>
-     <use xlink:href="#Arial-BoldMT-33" transform="translate(233.349609 0)"/>
-     <use xlink:href="#Arial-BoldMT-38" transform="translate(288.964844 0)"/>
-     <use xlink:href="#Arial-BoldMT-20" transform="translate(344.580078 0)"/>
-     <use xlink:href="#Arial-BoldMT-28" transform="translate(372.363281 0)"/>
-     <use xlink:href="#Arial-BoldMT-31" transform="translate(405.664062 0)"/>
-     <use xlink:href="#Arial-BoldMT-30" transform="translate(461.279297 0)"/>
-     <use xlink:href="#Arial-BoldMT-30" transform="translate(516.894531 0)"/>
-     <use xlink:href="#Arial-BoldMT-25" transform="translate(572.509766 0)"/>
-     <use xlink:href="#Arial-BoldMT-29" transform="translate(661.425781 0)"/>
-    </g>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle" x="126" y="98.096021" transform="rotate(-0 126 98.096021)">Fish 38 (100%)</text>
    </g>
   </g>
   <g id="axes_6">
@@ -1021,48 +561,33 @@ z
 " style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_59">
-    <path d="M 179.937031 130.835099 
-C 178.161316 138.001188 179.005077 145.571296 182.315074 152.170532 
-C 185.625071 158.769768 191.188 163.972871 197.993518 166.834847 
+    <path d="M 180.605543 148.043734 
+C 181.996822 152.234225 184.268248 156.079161 187.267074 159.319981 
+C 190.2659 162.560802 193.923368 165.123195 197.993518 166.834847 
 L 210 138.284531 
 z
-" style="fill: #d7c9f2; fill-opacity: 0.54902; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+" style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_60">
-    <path d="M 195.814827 110.751697 
-C 191.889731 112.773944 188.442071 115.612353 185.703698 119.076047 
-C 182.965325 122.539742 180.999027 126.549304 179.937031 130.835099 
+    <path d="M 179.400003 133.497431 
+C 179.019986 135.926565 178.930569 138.392333 179.133636 140.842612 
+C 179.336706 143.292892 179.830824 145.710299 180.605543 148.043734 
 L 210 138.284531 
 z
 " style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_61">
     <path d="M 210 107.312348 
-C 207.54132 107.312348 205.09137 107.605115 202.701921 108.184461 
-C 200.312473 108.763807 198.000479 109.625629 195.814827 110.751697 
+C 202.617183 107.312348 195.472241 109.952103 189.862852 114.752182 
+C 184.253462 119.55226 180.5411 126.203331 179.400003 133.497431 
 L 210 138.284531 
 z
-" style="fill: #36025c; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+" style="fill: #d7c9f2; fill-opacity: 0.54902; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="matplotlib.axis_11"/>
    <g id="matplotlib.axis_12"/>
    <g id="text_6">
-    <!-- Fish 45 (77%) -->
-    <g transform="translate(187.632812 98.096021) scale(0.07 -0.07)">
-     <use xlink:href="#Arial-BoldMT-46"/>
-     <use xlink:href="#Arial-BoldMT-69" transform="translate(61.083984 0)"/>
-     <use xlink:href="#Arial-BoldMT-73" transform="translate(88.867188 0)"/>
-     <use xlink:href="#Arial-BoldMT-68" transform="translate(144.482422 0)"/>
-     <use xlink:href="#Arial-BoldMT-20" transform="translate(205.566406 0)"/>
-     <use xlink:href="#Arial-BoldMT-34" transform="translate(233.349609 0)"/>
-     <use xlink:href="#Arial-BoldMT-35" transform="translate(288.964844 0)"/>
-     <use xlink:href="#Arial-BoldMT-20" transform="translate(344.580078 0)"/>
-     <use xlink:href="#Arial-BoldMT-28" transform="translate(372.363281 0)"/>
-     <use xlink:href="#Arial-BoldMT-37" transform="translate(405.664062 0)"/>
-     <use xlink:href="#Arial-BoldMT-37" transform="translate(461.279297 0)"/>
-     <use xlink:href="#Arial-BoldMT-25" transform="translate(516.894531 0)"/>
-     <use xlink:href="#Arial-BoldMT-29" transform="translate(605.810547 0)"/>
-    </g>
+    <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle" x="210" y="98.096021" transform="rotate(-0 210 98.096021)">Fish 45 (77%)</text>
    </g>
   </g>
  </g>
