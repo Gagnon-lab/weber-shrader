@@ -30,6 +30,13 @@ def run_likelihood_or_na(data):
 def process_clone(data):
     series = dict()
     it = init_time(data)
+    if (data['obs_result'] == (0, 0)).any():
+        return {
+            'init_time': it if it is not None else pd.NA,
+            'init_freq': freq_at(data, it) if it is not None else pd.NA,
+            **dict.fromkeys(('r_opt', 'l_max', 'lower', 'upper', 'l_null', 'r_opt_e', 'r_opt_l'), pd.NA),
+            'fit_status': 'Not fitted: sample with zero total observed counts',
+        }
     if it is None:
         # There is no observed data from this clone.
         return None
