@@ -1,4 +1,4 @@
-Settings used during the pipeline run [09.29.2026_11.42_AM].
+Settings used during the pipeline run [12.30.2026_10.18_AM].
 
 Step (A): throw out files with low read counts.
 	dataset ............. mp0.8_tq10

@@ -4,6 +4,7 @@ overwrite: true
 compress: true
 data_dir: gestalt_output
 dataset: mp0.8_tq10
+remove_s3: true
 total_read_cutoff: 1000
 used_prop_cutoff: 0.3
 reads_cutoff: 10
